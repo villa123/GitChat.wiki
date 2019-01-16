@@ -66,8 +66,10 @@ DI：Dependency Injection，依赖注入，在 Spring 框架负责创建 bean �
 <details stylecolor=red>
     <summary><b><font color=207f06>点击查看答案</font></b></summary>
     <p>答案：错误。</p>
+
+解析：此方法有一个弊端，当 spring.xml 中配置两个 Student 的 bean 时程序报错，因为此时两个 bean 都是由 Student 类生成的，IoC 容器无法将两个 bean 都返回，必须指定一个唯一的 bean，否则会抛出异常。
     <dl>
-        <dt>解析：此方法有一个弊端，当 spring.xml 中配置两个Student 的 bean 时程序报错，因为此时两个 bean 都是由 Student 类生成的，IoC 容器无法将两个 bean 都返回，必须指定一个唯一的 bean，否则会抛出异常。</dt>
+        <dt></dt>
         <dd></dd>
     </dl>
 </details>
