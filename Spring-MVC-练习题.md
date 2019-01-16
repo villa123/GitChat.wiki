@@ -7,8 +7,8 @@ B. 原型模式
 C. 工厂模式  
 D. 适配器模式  
 
-<details stylecolor=red>
-    <summary><b><font color=207f06>点击查看答案</font></b></summary>
+<details stylecolor="red">
+    <summary><b><font color="207f06">点击查看答案</font></b></summary>
     <p>答案：C</p>
     <dl>
         <dt></dt>
