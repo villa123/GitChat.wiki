@@ -49,7 +49,11 @@ DI：Dependency Injection，依赖注入，在 Spring 框架负责创建 bean �
 
 <details stylecolor=red>
     <summary><b><font color=207f06>点击查看答案</font></b></summary>
-    <p>答案：`<![CDATA[<张三>]]>`</p>
+    <p>答案：</p>
+
+```
+<![CDATA[<张三>]]>
+```
     <dl>
         <dt></dt>
         <dd></dd>
